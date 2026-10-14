@@ -24,7 +24,8 @@ for i in range(10, 0, -1):
 
 
 
-# 5.
+# 5
+
 for i in range(5, 51, 5):
     print(i, end=" ")
 
