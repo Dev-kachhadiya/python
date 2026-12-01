@@ -1,0 +1,83 @@
+# x = 10
+
+# def demo():
+#     x = 20
+#     print(x)
+
+# demo()
+# print(x)  
+
+# 20 , 10
+
+
+
+# -------Q-2-------------
+
+# x = 10
+
+# def demo():
+#     print(x)
+#     x = 20
+
+# demo()
+
+# ValueError 
+
+
+
+# ---------------Q-3-------------
+
+# for value in []:
+#     print(value)
+
+# print(value)
+
+
+#Name Error
+
+
+
+# -----------Q-4-----------
+
+# data = {"count": 0}
+
+# def update():
+#     data["count"] += 1
+
+# update()
+# print(data)
+
+
+
+# {'count': 1}
+
+
+# ------Q-5----------
+
+# def outer():
+#     x = 1
+#     def inner():
+#         return x
+#     return inner
+
+# f = outer()
+# print(f())
+
+
+#  1
+
+
+
+# -------Q-6------
+
+
+
+# x = 9
+# values = [x for x in range(3)]
+# print(x)
+# print(values)
+
+
+# 9
+# [0, 1, 2]
+
